@@ -1,2 +1,1 @@
-# Muhammadirhamna-analysis-projects
-Repository ini berisi berbagai proyek analisis data yang mencakup eksplorasi data, visualisasi, serta pengolahan data untuk menghasilkan insight yang bermanfaat dalam pengambilan keputusan.
+Repository ini berisi berbagai proyek yang saya kerjakan sebagai bagian dari proses pembelajaran dan pengembangan keterampilan dalam analisis data. Proyek-proyek di dalamnya mencakup pengolahan data, analisis sederhana, serta penyajian insight yang dapat membantu pengambilan keputusan. Melalui proyek ini, saya juga mengembangkan berbagai keterampilan seperti penggunaan Microsoft Excel, kemampuan presentasi dan komunikasi, problem solving, serta critical thinking dalam menganalisis permasalahan berbasis data.
